@@ -1,0 +1,508 @@
+{
+  "similarity_edges": [
+    {
+      "u": "Algebraic Solving",
+      "v": "Equation Solving More Than Two Steps",
+      "relation": "similar",
+      "rationale": "等式求解范畴",
+      "confidence": 0.75
+    },
+    {
+      "u": "Algebraic Solving",
+      "v": "Equation Solving Two or Fewer Steps",
+      "relation": "similar",
+      "rationale": "等式求解范畴",
+      "confidence": 0.75
+    },
+    {
+      "u": "Angles - Obtuse, Acute, and Right",
+      "v": "Angles on Parallel Lines Cut by a Transversal",
+      "relation": "similar",
+      "rationale": "角关系主题相关",
+      "confidence": 0.7
+    },
+    {
+      "u": "Angles - Obtuse, Acute, and Right",
+      "v": "Complementary and Supplementary Angles",
+      "relation": "similar",
+      "rationale": "角关系主题相关",
+      "confidence": 0.7
+    },
+    {
+      "u": "Angles on Parallel Lines Cut by a Transversal",
+      "v": "Complementary and Supplementary Angles",
+      "relation": "similar",
+      "rationale": "角关系主题相关",
+      "confidence": 0.7
+    },
+    {
+      "u": "Area Circle",
+      "v": "Area Irregular Figure",
+      "relation": "similar",
+      "rationale": "平面图形面积求法",
+      "confidence": 0.75
+    },
+    {
+      "u": "Area Circle",
+      "v": "Area Parallelogram",
+      "relation": "similar",
+      "rationale": "平面图形面积求法",
+      "confidence": 0.75
+    },
+    {
+      "u": "Area Circle",
+      "v": "Area Rectangle",
+      "relation": "similar",
+      "rationale": "平面图形面积求法",
+      "confidence": 0.75
+    },
+    {
+      "u": "Area Circle",
+      "v": "Area Trapezoid",
+      "relation": "similar",
+      "rationale": "平面图形面积求法",
+      "confidence": 0.75
+    },
+    {
+      "u": "Area Circle",
+      "v": "Area Triangle",
+      "relation": "similar",
+      "rationale": "平面图形面积求法",
+      "confidence": 0.75
+    },
+    {
+      "u": "Area Irregular Figure",
+      "v": "Area Parallelogram",
+      "relation": "similar",
+      "rationale": "平面图形面积求法",
+      "confidence": 0.75
+    },
+    {
+      "u": "Area Irregular Figure",
+      "v": "Area Rectangle",
+      "relation": "similar",
+      "rationale": "平面图形面积求法",
+      "confidence": 0.75
+    },
+    {
+      "u": "Area Irregular Figure",
+      "v": "Area Trapezoid",
+      "relation": "similar",
+      "rationale": "平面图形面积求法",
+      "confidence": 0.75
+    },
+    {
+      "u": "Area Irregular Figure",
+      "v": "Area Triangle",
+      "relation": "similar",
+      "rationale": "平面图形面积求法",
+      "confidence": 0.75
+    },
+    {
+      "u": "Area Parallelogram",
+      "v": "Area Rectangle",
+      "relation": "similar",
+      "rationale": "平面图形面积求法",
+      "confidence": 0.75
+    },
+    {
+      "u": "Area Parallelogram",
+      "v": "Area Trapezoid",
+      "relation": "similar",
+      "rationale": "平面图形面积求法",
+      "confidence": 0.75
+    },
+    {
+      "u": "Area Parallelogram",
+      "v": "Area Triangle",
+      "relation": "similar",
+      "rationale": "平面图形面积求法",
+      "confidence": 0.75
+    },
+    {
+      "u": "Area Rectangle",
+      "v": "Area Trapezoid",
+      "relation": "similar",
+      "rationale": "平面图形面积求法",
+      "confidence": 0.75
+    },
+    {
+      "u": "Area Rectangle",
+      "v": "Area Triangle",
+      "relation": "similar",
+      "rationale": "平面图形面积求法",
+      "confidence": 0.75
+    },
+    {
+      "u": "Area Trapezoid",
+      "v": "Area Triangle",
+      "relation": "similar",
+      "rationale": "平面图形面积求法",
+      "confidence": 0.75
+    },
+    {
+      "u": "Box and Whisker",
+      "v": "Circle Graph",
+      "relation": "similar",
+      "rationale": "都是数据表示与解读方式",
+      "confidence": 0.7
+    },
+    {
+      "u": "Box and Whisker",
+      "v": "Histogram as Table or Graph",
+      "relation": "similar",
+      "rationale": "都是数据表示与解读方式",
+      "confidence": 0.7
+    },
+    {
+      "u": "Box and Whisker",
+      "v": "Scatter Plot",
+      "relation": "similar",
+      "rationale": "都是数据表示与解读方式",
+      "confidence": 0.7
+    },
+    {
+      "u": "Box and Whisker",
+      "v": "Stem and Leaf Plot",
+      "relation": "similar",
+      "rationale": "都是数据表示与解读方式",
+      "confidence": 0.7
+    },
+    {
+      "u": "Circle Graph",
+      "v": "Histogram as Table or Graph",
+      "relation": "similar",
+      "rationale": "都是数据表示与解读方式",
+      "confidence": 0.7
+    },
+    {
+      "u": "Circle Graph",
+      "v": "Scatter Plot",
+      "relation": "similar",
+      "rationale": "都是数据表示与解读方式",
+      "confidence": 0.7
+    },
+    {
+      "u": "Circle Graph",
+      "v": "Stem and Leaf Plot",
+      "relation": "similar",
+      "rationale": "都是数据表示与解读方式",
+      "confidence": 0.7
+    },
+    {
+      "u": "Conversion of Fraction Decimals Percents",
+      "v": "Finding Percents",
+      "relation": "similar",
+      "rationale": "部分-整体与百分关系",
+      "confidence": 0.7
+    },
+    {
+      "u": "Conversion of Fraction Decimals Percents",
+      "v": "Fraction Of",
+      "relation": "similar",
+      "rationale": "部分-整体与百分关系",
+      "confidence": 0.7
+    },
+    {
+      "u": "Conversion of Fraction Decimals Percents",
+      "v": "Percent Discount",
+      "relation": "similar",
+      "rationale": "部分-整体与百分关系",
+      "confidence": 0.7
+    },
+    {
+      "u": "Conversion of Fraction Decimals Percents",
+      "v": "Percent Of",
+      "relation": "similar",
+      "rationale": "部分-整体与百分关系",
+      "confidence": 0.7
+    },
+    {
+      "u": "Conversion of Fraction Decimals Percents",
+      "v": "Percents",
+      "relation": "similar",
+      "rationale": "部分-整体与百分关系",
+      "confidence": 0.7
+    },
+    {
+      "u": "Counting Methods",
+      "v": "Venn Diagram",
+      "relation": "similar",
+      "rationale": "均用于组合与分类",
+      "confidence": 0.65
+    },
+    {
+      "u": "Equation Solving More Than Two Steps",
+      "v": "Equation Solving Two or Fewer Steps",
+      "relation": "similar",
+      "rationale": "等式求解范畴",
+      "confidence": 0.75
+    },
+    {
+      "u": "Finding Percents",
+      "v": "Fraction Of",
+      "relation": "similar",
+      "rationale": "部分-整体与百分关系",
+      "confidence": 0.7
+    },
+    {
+      "u": "Finding Percents",
+      "v": "Percent Discount",
+      "relation": "similar",
+      "rationale": "部分-整体与百分关系",
+      "confidence": 0.7
+    },
+    {
+      "u": "Finding Percents",
+      "v": "Percent Of",
+      "relation": "similar",
+      "rationale": "部分-整体与百分关系",
+      "confidence": 0.7
+    },
+    {
+      "u": "Finding Percents",
+      "v": "Percents",
+      "relation": "similar",
+      "rationale": "部分-整体与百分关系",
+      "confidence": 0.7
+    },
+    {
+      "u": "Finding Slope From Equation",
+      "v": "Finding Slope From Situation",
+      "relation": "similar",
+      "rationale": "围绕斜率的等价表征",
+      "confidence": 0.8
+    },
+    {
+      "u": "Finding Slope From Equation",
+      "v": "Finding Slope from Ordered Pairs",
+      "relation": "similar",
+      "rationale": "围绕斜率的等价表征",
+      "confidence": 0.8
+    },
+    {
+      "u": "Finding Slope From Equation",
+      "v": "Slope",
+      "relation": "similar",
+      "rationale": "围绕斜率的等价表征",
+      "confidence": 0.8
+    },
+    {
+      "u": "Finding Slope From Situation",
+      "v": "Finding Slope from Ordered Pairs",
+      "relation": "similar",
+      "rationale": "围绕斜率的等价表征",
+      "confidence": 0.8
+    },
+    {
+      "u": "Finding Slope From Situation",
+      "v": "Slope",
+      "relation": "similar",
+      "rationale": "围绕斜率的等价表征",
+      "confidence": 0.8
+    },
+    {
+      "u": "Finding Slope from Ordered Pairs",
+      "v": "Slope",
+      "relation": "similar",
+      "rationale": "围绕斜率的等价表征",
+      "confidence": 0.8
+    },
+    {
+      "u": "Fraction Of",
+      "v": "Percent Discount",
+      "relation": "similar",
+      "rationale": "部分-整体与百分关系",
+      "confidence": 0.7
+    },
+    {
+      "u": "Fraction Of",
+      "v": "Percent Of",
+      "relation": "similar",
+      "rationale": "部分-整体与百分关系",
+      "confidence": 0.7
+    },
+    {
+      "u": "Fraction Of",
+      "v": "Percents",
+      "relation": "similar",
+      "rationale": "部分-整体与百分关系",
+      "confidence": 0.7
+    },
+    {
+      "u": "Histogram as Table or Graph",
+      "v": "Scatter Plot",
+      "relation": "similar",
+      "rationale": "都是数据表示与解读方式",
+      "confidence": 0.7
+    },
+    {
+      "u": "Histogram as Table or Graph",
+      "v": "Stem and Leaf Plot",
+      "relation": "similar",
+      "rationale": "都是数据表示与解读方式",
+      "confidence": 0.7
+    },
+    {
+      "u": "Ordering Fractions",
+      "v": "Ordering Integers",
+      "relation": "similar",
+      "rationale": "同属大小比较任务",
+      "confidence": 0.75
+    },
+    {
+      "u": "Ordering Fractions",
+      "v": "Ordering Positive Decimals",
+      "relation": "similar",
+      "rationale": "同属大小比较任务",
+      "confidence": 0.75
+    },
+    {
+      "u": "Ordering Fractions",
+      "v": "Ordering Real Numbers",
+      "relation": "similar",
+      "rationale": "同属大小比较任务",
+      "confidence": 0.75
+    },
+    {
+      "u": "Ordering Integers",
+      "v": "Ordering Positive Decimals",
+      "relation": "similar",
+      "rationale": "同属大小比较任务",
+      "confidence": 0.75
+    },
+    {
+      "u": "Ordering Integers",
+      "v": "Ordering Real Numbers",
+      "relation": "similar",
+      "rationale": "同属大小比较任务",
+      "confidence": 0.75
+    },
+    {
+      "u": "Ordering Positive Decimals",
+      "v": "Ordering Real Numbers",
+      "relation": "similar",
+      "rationale": "同属大小比较任务",
+      "confidence": 0.75
+    },
+    {
+      "u": "Percent Discount",
+      "v": "Percent Of",
+      "relation": "similar",
+      "rationale": "部分-整体与百分关系",
+      "confidence": 0.7
+    },
+    {
+      "u": "Percent Discount",
+      "v": "Percents",
+      "relation": "similar",
+      "rationale": "部分-整体与百分关系",
+      "confidence": 0.7
+    },
+    {
+      "u": "Percent Of",
+      "v": "Percents",
+      "relation": "similar",
+      "rationale": "部分-整体与百分关系",
+      "confidence": 0.7
+    },
+    {
+      "u": "Probability of Two Distinct Events",
+      "v": "Probability of a Single Event",
+      "relation": "similar",
+      "rationale": "概率事件复杂度递进",
+      "confidence": 0.75
+    },
+    {
+      "u": "Recognize Linear Pattern",
+      "v": "Recognize Quadratic Pattern",
+      "relation": "similar",
+      "rationale": "函数模式识别任务",
+      "confidence": 0.7
+    },
+    {
+      "u": "Reflection",
+      "v": "Rotations",
+      "relation": "similar",
+      "rationale": "平面刚体变换类型",
+      "confidence": 0.8
+    },
+    {
+      "u": "Reflection",
+      "v": "Translations",
+      "relation": "similar",
+      "rationale": "平面刚体变换类型",
+      "confidence": 0.8
+    },
+    {
+      "u": "Rotations",
+      "v": "Translations",
+      "relation": "similar",
+      "rationale": "平面刚体变换类型",
+      "confidence": 0.8
+    },
+    {
+      "u": "Scatter Plot",
+      "v": "Stem and Leaf Plot",
+      "relation": "similar",
+      "rationale": "都是数据表示与解读方式",
+      "confidence": 0.7
+    },
+    {
+      "u": "Solving Systems of Linear Equations",
+      "v": "Solving Systems of Linear Equations by Graphing",
+      "relation": "similar",
+      "rationale": "线性方程组的两种方法",
+      "confidence": 0.8
+    },
+    {
+      "u": "Surface Area Cylinder",
+      "v": "Surface Area Rectangular Prism",
+      "relation": "similar",
+      "rationale": "三维图形表面积计算",
+      "confidence": 0.8
+    },
+    {
+      "u": "Volume Cylinder",
+      "v": "Volume Rectangular Prism",
+      "relation": "similar",
+      "rationale": "体积公式应用",
+      "confidence": 0.8
+    },
+    {
+      "u": "Volume Cylinder",
+      "v": "Volume Sphere",
+      "relation": "similar",
+      "rationale": "体积公式应用",
+      "confidence": 0.8
+    },
+    {
+      "u": "Volume Rectangular Prism",
+      "v": "Volume Sphere",
+      "relation": "similar",
+      "rationale": "体积公式应用",
+      "confidence": 0.8
+    },
+    {
+      "u": "Write Linear Equation from Graph",
+      "v": "Write Linear Equation from Ordered Pairs",
+      "relation": "similar",
+      "rationale": "同为线性建模表达",
+      "confidence": 0.8
+    },
+    {
+      "u": "Write Linear Equation from Graph",
+      "v": "Write Linear Equation from Situation",
+      "relation": "similar",
+      "rationale": "同为线性建模表达",
+      "confidence": 0.8
+    },
+    {
+      "u": "Write Linear Equation from Ordered Pairs",
+      "v": "Write Linear Equation from Situation",
+      "relation": "similar",
+      "rationale": "同为线性建模表达",
+      "confidence": 0.8
+    }
+  ]
+}
